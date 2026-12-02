@@ -1,70 +1,24 @@
-# GitHub Codespaces ♥️ React
+# 한빛글로벌무역 (HANBIT GLOBAL TRADE)
 
-Welcome to your shiny new Codespace running React! We've got everything fired up and running for you to explore React.
+React와 Vite로 구현한 B2B 수출입 무역 플랫폼입니다.
 
-You've got a blank canvas to work on from a git perspective as well. There's a single initial commit with the what you're seeing right now - where you go from here is up to you!
+## 주요 기능
 
-Everything you do here is contained within this one codespace. There is no repository on GitHub yet. If and when you’re ready you can click "Publish Branch" and we’ll create your repository and push up your project. If you were just exploring then and have no further need for this code then you can simply delete your codespace and it's gone forever.
+- **수출입 품목 카탈로그**: 카테고리 필터, 품목명/HS Code/수출국 검색, 단가·납기 정렬, 상세 스펙 모달
+- **인코텀즈(Incoterms 2020) 원가 계산기**: EXW, FOB, CFR, CIF, DDP 조건 및 운송 방식·도착항별 예상 비용(USD/KRW) 산출
+- **선적·통관 실시간 조회**: B/L 번호 및 컨테이너 번호 조회(`HBT-2026-8841`, `HBT-2026-9012`, `HBT-2026-7730` 샘플) 및 5단계 타임라인
+- **B2B 견적 요청서(RFQ)**: 견적함 수량 조절, 거래/결제 조건 선택, 공식 견적 접수 번호 발급 및 요약 복사
 
-This project was bootstrapped for you with [Vite](https://vitejs.dev/).
+## 실행 방법
 
-## Available Scripts
+```sh
+npm install
+npm start
+```
 
-In the project directory, you can run:
+브라우저에서 [http://localhost:3000/](http://localhost:3000/)을 열어 확인합니다.
 
-### `npm start`
+## 스크립트
 
-We've already run this for you in the `Codespaces: server` terminal window below. If you need to stop the server for any reason you can just run `npm start` again to bring it back online.
-
-Runs the app in the development mode.\
-Open [http://localhost:3000/](http://localhost:3000/) in the built-in Simple Browser (`Cmd/Ctrl + Shift + P > Simple Browser: Show`) to view your running application.
-
-The page will reload automatically when you make changes.\
-You may also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-## Learn More
-
-You can learn more in the [Vite documentation](https://vitejs.dev/guide/).
-
-To learn Vitest, a Vite-native testing framework, go to [Vitest documentation](https://vitest.dev/guide/)
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://sambitsahoo.com/blog/vite-code-splitting-that-works.html](https://sambitsahoo.com/blog/vite-code-splitting-that-works.html)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://github.com/btd/rollup-plugin-visualizer#rollup-plugin-visualizer](https://github.com/btd/rollup-plugin-visualizer#rollup-plugin-visualizer)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://dev.to/hamdankhan364/simplifying-progressive-web-app-pwa-development-with-vite-a-beginners-guide-38cf](https://dev.to/hamdankhan364/simplifying-progressive-web-app-pwa-development-with-vite-a-beginners-guide-38cf)
-
-### Advanced Configuration
-
-This section has moved here: [https://vitejs.dev/guide/build.html#advanced-base-options](https://vitejs.dev/guide/build.html#advanced-base-options)
-
-### Deployment
-
-This section has moved here: [https://vitejs.dev/guide/build.html](https://vitejs.dev/guide/build.html)
-
-### Troubleshooting
-
-This section has moved here: [https://vitejs.dev/guide/troubleshooting.html](https://vitejs.dev/guide/troubleshooting.html)
+- `npm test -- --run` : Vitest 단위·컴포넌트 테스트 실행
+- `npm run build` : `dist/` 프로덕션 번들 생성
